@@ -1,4 +1,4 @@
-# 🧠📈 Multi-Agent Finance Assistant – Morning Market Briefs
+#  Multi-Agent Finance Assistant – Morning Market Briefs
 
 A voice-enabled multi-agent system that delivers spoken market briefs to portfolio managers using a modular, open-source pipeline. Built with FastAPI microservices, Streamlit UI, Retrieval-Augmented Generation (RAG), and voice I/O, this system orchestrates a variety of specialized agents to extract, analyze, and communicate real-time financial insights.
 
